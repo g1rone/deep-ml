@@ -1,0 +1,12 @@
+import numpy as np
+
+def layer_normalization(X: np.ndarray, gamma: np.ndarray, beta: np.ndarray, epsilon: float = 1e-5) -> np.ndarray:
+    """
+    Perform Layer Normalization.
+    """
+    mean = np.mean(X, axis=2, keepdims=True)
+    var = np.var(X, axis=2, keepdims=True)
+
+    X_new = (X - mean) / np.sqrt(var + epsilon)
+
+    return X_new * gamma + beta
