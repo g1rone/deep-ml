@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:21:03.814Z",
+  "generated_at": "2026-12-29T11:30:11.746Z",
   "items": {
     "problem:23": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-29T11:21:02.974Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:263": {
+      "kind": "problem",
+      "id": "263",
+      "title": "Implement Binary Cross-Entropy Loss",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/263",
+      "path": "problems/0263-implement-binary-cross-entropy-loss",
+      "first_solved_at": "2026-12-29T11:30:10.835Z",
+      "last_pushed_at": "2026-12-29T11:30:10.835Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
